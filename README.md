@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Find overlapping or duplicate IPv4 and IPv6 subnets before planning network routes.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | JSON array of named canonical CIDRs |
+| Output | Duplicate and overlapping network findings |
+| Limits | Offline only; names and prefixes from real inventories can be sensitive. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py routes.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Cidr #Ipv6 #Networking #Python #Routing #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Offline IPv4 and IPv6 network overlap validation for safe multi-site route planning.
 
 ## Usage (Python 3.10+)

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "cidr-overlap-audit",
+  "title": "CIDR Overlap Audit",
+  "summary": "Find overlapping or duplicate IPv4 and IPv6 subnets before planning network routes.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py routes.json",
+    "inputs": "JSON array of named canonical CIDRs",
+    "outputs": "Duplicate and overlapping network findings",
+    "documentation": "README.md",
+    "limitations": "Offline only; names and prefixes from real inventories can be sensitive."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "cidr",
+    "ipv6",
+    "networking",
+    "python",
+    "routing",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Cidr",
+    "#Ipv6",
+    "#Networking",
+    "#Python",
+    "#Routing",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Find overlapping or duplicate IPv4 and IPv6 subnets before planning network routes. Inputs: JSON array of named canonical CIDRs. Outputs: Duplicate and overlapping network findings. Limits: Offline only; names and prefixes from real inventories can be sensitive.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

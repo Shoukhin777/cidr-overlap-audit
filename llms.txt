@@ -1,0 +1,28 @@
+# CIDR Overlap Audit
+
+> Find overlapping or duplicate IPv4 and IPv6 subnets before planning network routes.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: JSON array of named canonical CIDRs
+- Outputs: Duplicate and overlapping network findings
+- Example: `python tool.py routes.json`
+- Limitations: Offline only; names and prefixes from real inventories can be sensitive.
+- Topics: cidr, ipv6, networking, python, routing, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
